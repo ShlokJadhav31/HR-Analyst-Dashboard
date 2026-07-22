@@ -147,16 +147,6 @@ HR ANALYTICS
 └── README.md
 ```
 
----
-
-# 📁 Dataset
-
-- **Source:** IBM HR Analytics Dataset
-- **Records:** ~1,470 Employees
-- **Columns:** 35+
-
----
-
 # 🚀 Skills Demonstrated
 
 - Data Cleaning
